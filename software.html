@@ -1,89 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="stylesheet" href="css/style.css">
-		<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
-		<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
-		<link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
-		<link rel="manifest" href="img/site.webmanifest">
-		<meta name="theme-color" content="#ffffff">
-    <title>Alberto De Marchi</title>
-  </head>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+	<link rel="manifest" href="img/site.webmanifest">
+	<meta name="theme-color" content="#ffffff">
+	<title>Alberto De Marchi · Software</title>
+</head>
 
 <body>
 
-<div id="layout-content">
+	<div id="layout-content">
 
-<div id="toptitle">
-	<a href="index.html"><h1>Alberto De Marchi</h1></a>
-</div>
+		<div id="toptitle" class="pagehead">
+			<h1>Alberto De Marchi · Software</h1>
+			<a href="index.html">~home</a>
+		</div>
 
-<p>
-	&#8618; <a href="index.html"> Home </a> <br>
-	&#8618; <a href="publications.html"> Publications </a> <br>
-	<!--&#8618; <a href="teaching.html"> Teaching </a>-->
-</p>
+		Open-source packages I develop or contribute to, with pointers to the related <a href="publications.html">papers</a>.
+		More code is on <a href="https://www.github.com/aldma">GitHub</a>.
 
-<h2>Software</h2>
+		<h3>Main developer</h3>
 
-A list of prototype software packages developed for performing numerical experiments on various research projects.
+		<p>
+			<a href="https://github.com/aldma/qpdo">QPDO</a><br>
+			The Quadratic Primal-Dual Optimizer (QPDO) solver is a numerical optimization package for convex
+			quadratic programming.
+			Written in C, with MATLAB interface.
+			<ul class="refs">
+				<li><a href="publications.html#demarchi2022qpdo">On a primal-dual Newton proximal method for convex quadratic
+				programs</a> (2022)</li>
+			</ul>
+		</p>
 
-For more details, other projects and personal code please visit my <a href="https://www.github.com/aldma">GitHub</a> account.
+		<p>
+			<a href="https://github.com/aldma/Bazinga.jl">Bazinga.jl</a><br>
+			A Julia package for constrained composite (nonsmooth, nonconvex, nonlinear) optimization based on augmented Lagrangian methods.
+			<ul class="refs">
+				<li><a href="publications.html#demarchi2024implicit">Implicit augmented Lagrangian and generalized optimization</a> (2024)</li>
+				<li><a href="publications.html#demarchi2023constrained">Constrained composite optimization and augmented Lagrangian methods</a> (2023)</li>
+				<li><a href="publications.html#demarchi2021dissertation">Augmented Lagrangian and Proximal Methods for Constrained Structured Optimization</a> (2021)</li>
+			</ul>
+		</p>
 
-<ul>
-	<li>
-		<b>QPDO</b> <br>
-				The Quadratic Primal-Dual Optimizer (<b>QPDO</b>) solver is a numerical optimization package for convex quadratic programming.
-				<div>
-					<span class="bib-links" onclick="event.stopPropagation();">
-					[ <a href="https://github.com/aldma/qpdo" target="_blank" rel="noopener noreferrer">code</a> |
-					  <a href="publications.html#bib_demarchi2022qpdo">paper</a>
-					]
-					</span>
-				</div>
-				Written in C, with MATLAB interface. <br>
-				The method relies on a primal-dual proximal regularization of the original problem and	a tailored damped semismooth Newton's method.
-	</li>
-  <br>
-	<li>
-		<b>HALeqO.jl</b><br>
-				A numerical optimization package implementing a Homotopy Augmented Lagrangian method for targeting EQuality-constrained nonlinear Optimization problems.
-				<div>
-					<span class="bib-links" onclick="event.stopPropagation();">
-					[ <a href="https://github.com/aldma/HALeqO.jl" target="_blank" rel="noopener noreferrer">code</a> |
-					  <a href="publications.html#bib_demarchi2021augmented">paper</a>
-					]
-					</span>
-				</div>
-				Written in Julia.
-				The method relies on primal-dual proximal regularization and globalised Newton's steps with Armijo's line-search.
-	</li>
-	<br>
-	<li>
-		<b>Bazinga.jl</b><br>
-			A toolbox for constrained composite programming: nonsmooth, nonconvex, nonlinear, constrained optimization problems.
-				<div>
-					<span class="bib-links" onclick="event.stopPropagation();">
-					[ <a href="https://github.com/aldma/Bazinga.jl" target="_blank" rel="noopener noreferrer">code</a> |
-					  <a href="publications.html#bib_demarchi2021dissertation">phdthesis</a> | 
-					  <a href="publications.html#bib_demarchi2022constained">paper</a>
-					]
-					</span>
-				</div>
-				Written in Julia.
-				The class of constrained composite optimization problem was investigated in my doctoral dissertation and in a subsequent article, as well as the algorithmic framework based on augmented Lagrangian and proximal methods.
-	</li>
-</ul>
+		<h3>Co-developer and contributor</h3>
 
-<div id="footer" align=right>
-	<a>Last updated: 2023-01-01</a>
-</div>
+		<p>
+			<a href="https://github.com/JuliaSmoothOptimizers/Envelopt.jl">Envelopt.jl</a><br>
+			Developed with <a href="https://dpo.github.io/">Dominique Orban</a>.
+			A Julia package for constrained convex composite optimization, part of <a href="https://github.com/JuliaSmoothOptimizers">JuliaSmoothOptimizers</a>.
+			<ul class="refs">
+				<li><a href="publications.html#demarchi2026envelopt">Envelopt: Constrained convex composite optimization</a> (2026)</li>
+			</ul>
+		</p>
 
-</div>
+		<p>
+			<a href="https://github.com/JuliaSmoothOptimizers/RegularizedOptimization.jl">RegularizedOptimization.jl</a><br>
+			Contributor.
+			A Julia framework for regularized and nonsmooth optimization, part of <a href="https://github.com/JuliaSmoothOptimizers">JuliaSmoothOptimizers</a>.
+			<ul class="refs">
+				<li><a href="publications.html#gollier2026regularized">RegularizedOptimization.jl: A Julia framework for
+				regularized and nonsmooth optimization</a> (2026)</li>
+			</ul>
+		</p>
+
+		<p>
+			<a href="https://github.com/JuliaFirstOrder/ProximalAlgorithms.jl">ProximalAlgorithms.jl</a><br>
+			Contributor.
+			A Julia toolkit of proximal algorithms for nonsmooth optimization, part of <a href="https://github.com/JuliaFirstOrder">JuliaFirstOrder</a>.
+			<ul class="refs">
+				<li><a href="publications.html#demarchi2023monotony">Proximal gradient methods beyond monotony</a> (2023)</li>
+				<li><a href="publications.html#demarchi2022proximal">Proximal gradient algorithms under local Lipschitz gradient continuity</a> (2022)</li>
+			</ul>
+		</p>
+
+		<div id="footer">
+			Latest build: 2026-12-12
+		</div>
+
+	</div>
 
 </body>
+
 </html>
