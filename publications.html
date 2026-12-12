@@ -655,6 +655,169 @@
                 </dd>
             </dl>
 
+            <dl>
+                <dt>
+                    <a
+                        class="bib-title"
+                        id="bib_bui2026cutting"
+                        href="https://arxiv.org/abs/2511.00520"
+                    >
+                        Cutting plane methods with gradient-based heuristics
+                    </a>
+                </dt>
+                <dd>
+                    <div>
+                        <em class="author">Bùi</em>,
+                        <em class="author">De Marchi</em> (2025)
+                    </div>
+                    <div>
+                        <span
+                            class="bib-links"
+                            onclick="event.stopPropagation()"
+                        >
+                            [
+                            <a
+                                href="javascript:showHideFun('bib_abstract_bui2026cutting')"
+                                >abstract</a
+                            >
+                            |
+                            <a href="https://arxiv.org/abs/2511.00520">arXiv</a>
+                            |
+                            <a
+                                href="javascript:showHideFun('bib_bibtex_bui2026cutting')"
+                                >bibtex</a
+                            >
+                            ]
+                        </span>
+                    </div>
+                    <div
+                        class="bib-abstract"
+                        id="bib_abstract_bui2026cutting"
+                        hidden
+                    >
+                        Cutting plane methods, particularly outer approximation,
+                        are a well-established approach for solving nonlinear
+                        discrete optimization problems without relaxing the
+                        integrality of decision variables. While powerful in
+                        theory, their computational performance can be highly
+                        variable. Recent research has shown that constructing
+                        cutting planes at the projection of infeasible points
+                        onto the feasible set can significantly improve the
+                        performance of cutting plane approaches. Motivated by
+                        this, we examine whether constructing cuts at feasible
+                        points closer to the optimal solution set could further
+                        enhance the effectiveness of cutting plane methods. We
+                        propose a hybrid method that combines the global
+                        convergence guarantees of cutting plane methods with the
+                        local exploration capabilities of first-order
+                        optimization techniques. Specifically, we use projected
+                        gradient methods as a heuristic to identify promising
+                        regions of the solution space and generate tighter, more
+                        informative cuts. We focus on binary optimization
+                        problems with convex differentiable objective functions,
+                        where projection operations can be efficiently computed
+                        via mixed-integer linear programming. By constructing
+                        cuts at points closer to the optimal solution set and
+                        eliminating non-optimal regions, the algorithm achieves
+                        better approximation of the feasible region and faster
+                        convergence. Numerical experiments confirm that our
+                        approach improves both the quality of the solution and
+                        computational efficiency across different solver
+                        configurations. This framework provides a flexible
+                        foundation for further extensions to more general
+                        discrete domains and offers a promising heuristic to the
+                        toolkit for nonlinear discrete optimization.
+                    </div>
+                    <div
+                        class="bib-bibtex"
+                        id="bib_bibtex_bui2026cutting"
+                        hidden
+                    >
+                        <pre>
+@misc{bui2025cutting,
+    author      = {B\`ui, H\`oa T. and De~Marchi, Alberto},
+    title       = {Cutting plane methods with gradient-based heuristics},
+    year        = {2025},
+    eprinttype  = {arxiv},
+    eprint      = {2511.00520},
+}</pre
+                        >
+                    </div>
+                </dd>
+            </dl>
+
+            <dl>
+                <dt>
+                    <a
+                        class="bib-title"
+                        id="bib_demarchi2024affordable"
+                        href="https://doi.org/10.48550/arXiv.2406.12436"
+                    >
+                        Affordable mixed-integer Lagrangian methods: optimality
+                        conditions and convergence analysis
+                    </a>
+                </dt>
+                <dd>
+                    <div><em class="author">De Marchi</em>. (2024)</div>
+                    <div>
+                        <span
+                            class="bib-links"
+                            onclick="event.stopPropagation()"
+                        >
+                            [
+                            <a
+                                href="javascript:showHideFun('bib_abstract_demarchi2024affordable')"
+                                >abstract</a
+                            >
+                            |
+                            <a href="https://arxiv.org/abs/2406.12436">arXiv</a>
+                            |
+                            <a
+                                href="javascript:showHideFun('bib_bibtex_demarchi2024affordable')"
+                                >bibtex</a
+                            >
+                            ]
+                        </span>
+                    </div>
+                    <div
+                        class="bib-abstract"
+                        id="bib_abstract_demarchi2024affordable"
+                        hidden
+                    >
+                        Necessary optimality conditions in Lagrangian form and
+                        the augmented Lagrangian framework are extended to
+                        mixed-integer nonlinear optimization, without any
+                        convexity assumptions. Building upon a recently
+                        developed notion of local optimality for problems with
+                        polyhedral and integrality constraints, a
+                        characterization of local minimizers and critical points
+                        is given for problems including also nonlinear
+                        constraints. This approach lays the foundations for
+                        developing affordable sequential minimization algorithms
+                        with convergence guarantees to critical points from
+                        arbitrary initializations. A primal-dual perspective, a
+                        local saddle point property, and the dual relationships
+                        with the proximal point algorithm are also advanced in
+                        the presence of integer variables.
+                    </div>
+                    <div
+                        class="bib-bibtex"
+                        id="bib_bibtex_demarchi2024affordable"
+                        hidden
+                    >
+                        <pre>
+@misc{demarchi2024affordable,
+    author      = {De~Marchi, Alberto},
+    title       = {Affordable mixed-integer {L}agrangian methods: optimality conditions and convergence analysis},
+    year        = {2024},
+    eprinttype  = {arxiv},
+    eprint      = {2406.12436},
+}</pre
+                        >
+                    </div>
+                </dd>
+            </dl>
+
             <h3>Journal Articles</h3>
 
             <dl>
@@ -750,11 +913,11 @@
                 </dd>
             </dl>
 
-            <dl id="demarchi2025augmented">
+            <dl id="demarchi2026augmented">
                 <dt>
                     <a
                         class="bib-title"
-                        id="bib_demarchi2025augmented"
+                        id="bib_demarchi2026augmented"
                         href="https://arxiv.org/abs/2511.07117"
                     >
                         Augmented Lagrangian methods for fully convex composite
@@ -774,14 +937,14 @@
                         >
                             [
                             <a
-                                href="javascript:showHideFun('bib_abstract_demarchi2025augmented')"
+                                href="javascript:showHideFun('bib_abstract_demarchi2026augmented')"
                                 >abstract</a
                             >
                             |
                             <a href="https://arxiv.org/abs/2511.07117">arXiv</a>
                             |
                             <a
-                                href="javascript:showHideFun('bib_bibtex_demarchi2025augmented')"
+                                href="javascript:showHideFun('bib_bibtex_demarchi2026augmented')"
                                 >bibtex</a
                             >
                             ]
@@ -789,7 +952,7 @@
                     </div>
                     <div
                         class="bib-abstract"
-                        id="bib_abstract_demarchi2025augmented"
+                        id="bib_abstract_demarchi2026augmented"
                         hidden
                     >
                         This paper is concerned with augmented Lagrangian
@@ -814,11 +977,11 @@
                     </div>
                     <div
                         class="bib-bibtex"
-                        id="bib_bibtex_demarchi2025augmented"
+                        id="bib_bibtex_demarchi2026augmented"
                         hidden
                     >
                         <pre>
-@article{demarchi2025augmented,
+@article{demarchi2026augmented,
     author      = {De~Marchi, Alberto and Hoheisel, Tim and Mehlitz, Patrick},
     title       = {Augmented {L}agrangian methods for fully convex composite optimization},
     journal     = {Mathematics of Operations Research},
@@ -950,8 +1113,6 @@
                                 >abstract</a
                             >
                             | <a href="bib/demarchi2025penalty.pdf">pdf</a> |
-                            <a href="https://arxiv.org/abs/2406.09901">arXiv</a>
-                            |
                             <a
                                 href="javascript:showHideFun('bib_bibtex_demarchi2025penalty')"
                                 >bibtex</a
@@ -1100,11 +1261,6 @@
                     </div>
                     <div class="bib-info">
                         Optimization Letters <b>19</b>, 9 (2025).
-                        <!--<br><br>
-					INOC 2024, Dublin, March 2024
-					Engineering Mathematics Days, Munich, December 2024
-					Curtin University, Perth, January 2025
-					-->
                     </div>
                 </dd>
             </dl>
@@ -1202,16 +1358,6 @@
                         Open Journal of Mathematical Optimization <b>5</b>, 3
                         (2024).
                     </div>
-                    <!--<br><br>
-					WOMBAT 2022, Dec 2022, Perth, WA, AU. [<a href="https://wombat.mocao.org/">web</a>]<br>
-					SIAM CSE 23, Feb 2023, Amsterdam, NL. [<a href="https://www.siam.org/conferences/cm/conference/cse23">web</a>] invited
-					SIGOPT 2022, Mar 2023, Cottbus, DE. [<a href="https://www.sigopt2022.b-tu.de/">web</a>]<br>
-					GOR 2023 Hamburg, August 2023
-					NOPTA 2024 Antwerp, April 2024 poster
-					MOP 2024 Saarbrucken, June 2024 invited seminar online
-					EUROPT 2024 Lund, June 2024 invited
-					EURO 2024 Copenhagen, July 2024 invited
-				-->
                 </dd>
             </dl>
 
@@ -1750,13 +1896,6 @@
                     <div class="bib-info">
                         Mathematical Programming <b>201</b>, 863&ndash;896
                         (2023).
-                        <!--<br><br>
-			Stockholm Optimization Days 2022<br>
-			&#8766; Jun 2022, Stockholm, SE. [<a href="https://www.kth.se/math/stockholm-optimization-days-2022">web</a>]<br>
-			MOCAO Variational Analysis Seminar, 4th season<br>
-			&#8766; May 2022, AoE. [<a href="http://www.mocao.org/2022/05/21/va-opt-alberto-de-marchi/">web</a>,
-			<a href="https://youtu.be/LO32K7mp5Gg">video</a>,
-			<a href="http://www.mocao.org/wp-content/uploads/2022/05/2022_05_25_-Marchi.pdf">slides</a>]-->
                     </div>
                 </dd>
             </dl>
@@ -2023,16 +2162,6 @@
                         <a href="https://doi.org/10.1007/s10589-023-00538-4"
                             >COAP 2022 Best Paper Prize</a
                         >
-                        <!--18th Workshop on Advances in Continuous Optimization Toulouse<br>
-			&#8766; EUROPT21, Jul 2021, (virtual) Toulouse, FR. [<a href="http://europt2021.recherche.enac.fr/">web</a>]<br>
-			SIAM Conference on Optimization<br>
-			&#8766; SIAM OP21, Jul 2021, (virtual) Spokane, WA, US. [<a href="https://www.siam.org/conferences/cm/conference/op21">web</a>]<br>
-			INFORMS Annual Meeting 2021<br>
-			&#8766; INFORMS AN21, Oct 2021, (virtual) Anaheim, CA, US. [<a href="http://meetings2.informs.org/wordpress/anaheim2021/">web</a>]<br>
-			7th IMA Conference on Numerical Linear Algebra and Optimization<br>
-			&#8766; IMA NLAO, Jun 2022, Birmingham, UK. [<a href="https://ima.org.uk/12530/7th-ima-conference-on-numerical-linear-algebra-and-optimization/">web</a>]<br>
-			International Conference on Scientific Computation and Differential Equations<br>
-			&#8766; SciCADE, Jul 2022, Reykjavík, IS. [<a href="https://scicade2021.hi.is/">web</a>]-->
                     </div>
                 </dd>
             </dl>
@@ -2217,7 +2346,7 @@
 
             <h3>Conference Proceedings</h3>
 
-            <!--            <dl>
+            <dl>
                 <dt>
                     <a
                         class="bib-title"
@@ -2244,9 +2373,7 @@
                                 href="javascript:showHideFun('bib_abstract_bertolazzi2026dynamic')"
                                 >abstract</a
                             >
-                            |
-                            <a href="https://arxiv.org/abs/2608.03349">arXiv</a>
-                            |
+                            | <a href="bib/bertolazzi2026dynamic.pdf">pdf</a> |
                             <a
                                 href="javascript:showHideFun('bib_bibtex_bertolazzi2026dynamic')"
                                 >bibtex</a
@@ -2289,8 +2416,7 @@
     title       = {Dynamic proximal point method for unconstrained minimization},
     editor      = {Sergeyev, Yaroslav D. and Kvasov, Dmitri E. and Astorino, Annabella},
     booktitle   = {Numerical Computations: Theory and Algorithms},
-    publisher   = {Springer Nature Switzerland},
-    address     = {Cham},
+    publisher   = {Springer},
     year        = {2026},
     pages       = {},
     eprinttype  = {arxiv},
@@ -2304,14 +2430,90 @@
                         2026), Jun 2026, Curinga, IT.
                     </div>
                 </dd>
-            </dl>-->
+            </dl>
 
-            <!--            <dl id="demarchi2025supporting">
+            <dl id="demarchi2026condensing">
+                <dt>
+                    <a
+                        class="bib-title"
+                        id="bib_demarchi2026condensing"
+                        href="https://arxiv.org/abs/2510.17465"
+                    >
+                        A condensing approach for linear-quadratic optimization
+                        with geometric constraints
+                    </a>
+                </dt>
+                <dd>
+                    <div><em class="author">De Marchi</em> (2025)</div>
+                    <div>
+                        <span
+                            class="bib-links"
+                            onclick="event.stopPropagation()"
+                        >
+                            [
+                            <a
+                                href="javascript:showHideFun('bib_abstract_demarchi2026condensing')"
+                                >abstract</a
+                            >
+                            | <a href="bib/demarchi2026condensing.pdf">pdf</a> |
+                            <a
+                                href="javascript:showHideFun('bib_bibtex_demarchi2026condensing')"
+                                >bibtex</a
+                            >
+                            ]
+                        </span>
+                    </div>
+                    <div
+                        class="bib-abstract"
+                        id="bib_abstract_demarchi2026condensing"
+                        hidden
+                    >
+                        Optimization problems with convex quadratic cost and
+                        polyhedral constraints are ubiquitous in signal
+                        processing, automatic control and decision-making. We
+                        consider here an enlarged problem class that allows to
+                        encode logical conditions and cardinality constraints,
+                        among others. In particular, we cover also situations
+                        where parts of the constraints are nonconvex and
+                        possibly complicated, but it is practical to compute
+                        projections onto this nonconvex set. Our approach
+                        combines the augmented Lagrangian framework with a
+                        solver-agnostic structure-exploiting subproblem
+                        reformulation. While convergence guarantees follow from
+                        the former, the proposed condensing technique leads to
+                        significant improvements in computational performance.
+                    </div>
+                    <div
+                        class="bib-bibtex"
+                        id="bib_bibtex_demarchi2026condensing"
+                        hidden
+                    >
+                        <pre>
+@inproceedings{demarchi2026condensing,
+    author      = {De~Marchi, Alberto},
+    title       = {A condensing approach for linear-quadratic optimization with geometric constraints},
+    booktitle   = {2026 European Control Conference (ECC)},
+    year        = {2026},
+    pages       = {3833--3838},
+    eprinttype  = {arxiv},
+    eprint      = {2510.17465},
+    note        = {in press},
+}</pre
+                        >
+                    </div>
+                    <div class="bib-info">
+                        European Control Conference (ECC 26), Jul 2026,
+                        Reykjavík, IS.
+                    </div>
+                </dd>
+            </dl>
+
+            <dl id="demarchi2025supporting">
                 <dt>
                     <a
                         class="bib-title"
                         id="bib_demarchi2025supporting"
-                        href=""
+                        href="https://doi.org/10.5220/0013657800003979"
                     >
                         Supporting resilient, ethical, and verifiable anonymous
                         identities through blockchains
@@ -2335,13 +2537,11 @@
                                 href="javascript:showHideFun('bib_abstract_demarchi2025supporting')"
                                 >abstract</a
                             >
-                            | <a href="">pdf</a> |
+                            | <a href="bib/demarchi2025supporting.pdf">pdf</a> |
                             <a
                                 href="javascript:showHideFun('bib_bibtex_demarchi2025supporting')"
                                 >bibtex</a
                             >
-                            |
-                            <a href="">code</a>
                             ]
                         </span>
                     </div>
@@ -2393,86 +2593,8 @@
                         >
                     </div>
                     <div class="bib-info">
-                        Proceedings of the 22nd International Conference on
-                        Security and Cryptography - SECRYPT
-                    </div>
-                </dd>
-            </dl>-->
-
-            <dl>
-                <dt>
-                    <a
-                        class="bib-title"
-                        id="bib_demarchi2026condensing"
-                        href="https://arxiv.org/abs/2510.17465"
-                    >
-                        A condensing approach for linear-quadratic optimization
-                        with geometric constraints
-                    </a>
-                </dt>
-                <dd>
-                    <div><em class="author">De Marchi</em> (2025)</div>
-                    <div>
-                        <span
-                            class="bib-links"
-                            onclick="event.stopPropagation()"
-                        >
-                            [
-                            <a
-                                href="javascript:showHideFun('bib_abstract_demarchi2026condensing')"
-                                >abstract</a
-                            >
-                            |
-                            <a href="https://arxiv.org/abs/2510.17465">arXiv</a>
-                            |
-                            <a
-                                href="javascript:showHideFun('bib_bibtex_demarchi2026condensing')"
-                                >bibtex</a
-                            >
-                            ]
-                        </span>
-                    </div>
-                    <div
-                        class="bib-abstract"
-                        id="bib_abstract_demarchi2026condensing"
-                        hidden
-                    >
-                        Optimization problems with convex quadratic cost and
-                        polyhedral constraints are ubiquitous in signal
-                        processing, automatic control and decision-making. We
-                        consider here an enlarged problem class that allows to
-                        encode logical conditions and cardinality constraints,
-                        among others. In particular, we cover also situations
-                        where parts of the constraints are nonconvex and
-                        possibly complicated, but it is practical to compute
-                        projections onto this nonconvex set. Our approach
-                        combines the augmented Lagrangian framework with a
-                        solver-agnostic structure-exploiting subproblem
-                        reformulation. While convergence guarantees follow from
-                        the former, the proposed condensing technique leads to
-                        significant improvements in computational performance.
-                    </div>
-                    <div
-                        class="bib-bibtex"
-                        id="bib_bibtex_demarchi2026condensing"
-                        hidden
-                    >
-                        <pre>
-@inproceedings{demarchi2026condensing,
-    author      = {De~Marchi, Alberto},
-    title       = {A condensing approach for linear-quadratic optimization with geometric constraints},
-    booktitle   = {2026 European Control Conference (ECC)},
-    year        = {2026},
-    pages       = {3833--3838},
-    eprinttype  = {arxiv},
-    eprint      = {2510.17465},
-    note        = {in press},
-}</pre
-                        >
-                    </div>
-                    <div class="bib-info">
-                        European Control Conference (ECC 26), Jul 2026,
-                        Reykjavík, IS.
+                        22nd International Conference on Security and
+                        Cryptography - SECRYPT, June 2025, Bilbao, ES.
                     </div>
                 </dd>
             </dl>
@@ -2596,6 +2718,7 @@
                                 >abstract</a
                             >
                             |
+                            <a href="bib/ciabattini2025generative.pdf">pdf</a> |
                             <a
                                 href="javascript:showHideFun('bib_bibtex_ciabattini2025generative')"
                                 >bibtex</a
@@ -2929,7 +3052,6 @@
                     <div class="bib-info">
                         22nd IFAC World Congress, pp. 1247&ndash;1252, Jul 2023,
                         Yokohama, JP.
-                        <!--[<a href="https://www.ifac2023.org/">web</a>]-->
                     </div>
                 </dd>
             </dl>
@@ -3676,171 +3798,6 @@
                 </dd>
             </dl>
 
-            <h3>Technical Reports</h3>
-
-            <dl>
-                <dt>
-                    <a
-                        class="bib-title"
-                        id="bib_bui2026cutting"
-                        href="https://arxiv.org/abs/2511.00520"
-                    >
-                        Cutting plane methods with gradient-based heuristics
-                    </a>
-                </dt>
-                <dd>
-                    <div>
-                        <em class="author">Bùi</em>,
-                        <em class="author">De Marchi</em> (2025)
-                    </div>
-                    <div>
-                        <span
-                            class="bib-links"
-                            onclick="event.stopPropagation()"
-                        >
-                            [
-                            <a
-                                href="javascript:showHideFun('bib_abstract_bui2026cutting')"
-                                >abstract</a
-                            >
-                            |
-                            <a href="https://arxiv.org/abs/2511.00520">arXiv</a>
-                            |
-                            <a
-                                href="javascript:showHideFun('bib_bibtex_bui2026cutting')"
-                                >bibtex</a
-                            >
-                            ]
-                        </span>
-                    </div>
-                    <div
-                        class="bib-abstract"
-                        id="bib_abstract_bui2026cutting"
-                        hidden
-                    >
-                        Cutting plane methods, particularly outer approximation,
-                        are a well-established approach for solving nonlinear
-                        discrete optimization problems without relaxing the
-                        integrality of decision variables. While powerful in
-                        theory, their computational performance can be highly
-                        variable. Recent research has shown that constructing
-                        cutting planes at the projection of infeasible points
-                        onto the feasible set can significantly improve the
-                        performance of cutting plane approaches. Motivated by
-                        this, we examine whether constructing cuts at feasible
-                        points closer to the optimal solution set could further
-                        enhance the effectiveness of cutting plane methods. We
-                        propose a hybrid method that combines the global
-                        convergence guarantees of cutting plane methods with the
-                        local exploration capabilities of first-order
-                        optimization techniques. Specifically, we use projected
-                        gradient methods as a heuristic to identify promising
-                        regions of the solution space and generate tighter, more
-                        informative cuts. We focus on binary optimization
-                        problems with convex differentiable objective functions,
-                        where projection operations can be efficiently computed
-                        via mixed-integer linear programming. By constructing
-                        cuts at points closer to the optimal solution set and
-                        eliminating non-optimal regions, the algorithm achieves
-                        better approximation of the feasible region and faster
-                        convergence. Numerical experiments confirm that our
-                        approach improves both the quality of the solution and
-                        computational efficiency across different solver
-                        configurations. This framework provides a flexible
-                        foundation for further extensions to more general
-                        discrete domains and offers a promising heuristic to the
-                        toolkit for nonlinear discrete optimization.
-                    </div>
-                    <div
-                        class="bib-bibtex"
-                        id="bib_bibtex_bui2026cutting"
-                        hidden
-                    >
-                        <pre>
-@misc{bui2025cutting,
-    author      = {B\`ui, H\`oa T. and De~Marchi, Alberto},
-    title       = {Cutting plane methods with gradient-based heuristics},
-    year        = {2025},
-    eprinttype  = {arxiv},
-    eprint      = {2511.00520},
-}</pre
-                        >
-                    </div>
-                </dd>
-            </dl>
-
-            <dl>
-                <dt>
-                    <a
-                        class="bib-title"
-                        id="bib_demarchi2024affordable"
-                        href="https://doi.org/10.48550/arXiv.2406.12436"
-                    >
-                        Affordable mixed-integer Lagrangian methods: optimality
-                        conditions and convergence analysis
-                    </a>
-                </dt>
-                <dd>
-                    <div><em class="author">De Marchi</em>. (2024)</div>
-                    <div>
-                        <span
-                            class="bib-links"
-                            onclick="event.stopPropagation()"
-                        >
-                            [
-                            <a
-                                href="javascript:showHideFun('bib_abstract_demarchi2024affordable')"
-                                >abstract</a
-                            >
-                            |
-                            <a href="https://arxiv.org/abs/2406.12436">arXiv</a>
-                            |
-                            <a
-                                href="javascript:showHideFun('bib_bibtex_demarchi2024affordable')"
-                                >bibtex</a
-                            >
-                            ]
-                        </span>
-                    </div>
-                    <div
-                        class="bib-abstract"
-                        id="bib_abstract_demarchi2024affordable"
-                        hidden
-                    >
-                        Necessary optimality conditions in Lagrangian form and
-                        the augmented Lagrangian framework are extended to
-                        mixed-integer nonlinear optimization, without any
-                        convexity assumptions. Building upon a recently
-                        developed notion of local optimality for problems with
-                        polyhedral and integrality constraints, a
-                        characterization of local minimizers and critical points
-                        is given for problems including also nonlinear
-                        constraints. This approach lays the foundations for
-                        developing affordable sequential minimization algorithms
-                        with convergence guarantees to critical points from
-                        arbitrary initializations. A primal-dual perspective, a
-                        local saddle point property, and the dual relationships
-                        with the proximal point algorithm are also advanced in
-                        the presence of integer variables.
-                    </div>
-                    <div
-                        class="bib-bibtex"
-                        id="bib_bibtex_demarchi2024affordable"
-                        hidden
-                    >
-                        <pre>
-@misc{demarchi2024affordable,
-    author      = {De~Marchi, Alberto},
-    title       = {Affordable mixed-integer {L}agrangian methods: optimality conditions and convergence analysis},
-    year        = {2024},
-    eprinttype  = {arxiv},
-    eprint      = {2406.12436},
-}</pre
-                        >
-                    </div>
-                </dd>
-            </dl>
-
             <h3>Theses</h3>
 
             <dl id="demarchi2021dissertation">
@@ -4044,7 +4001,7 @@
                 </dd>
             </dl>
 
-            <div id="footer">Latest build: 2026-11-03</div>
+            <div id="footer">Latest build: 2026-12-12</div>
         </div>
     </body>
 </html>
