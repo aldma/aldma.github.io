@@ -41,6 +41,24 @@ a:hover {
 	cursor: pointer;
 }
 
+#toptitle.pagehead {
+	display: flex;               /* the id selector beats any existing div#toptitle rule */
+	flex-flow: row nowrap;       /* never wrap */
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 1em;
+}
+#toptitle.pagehead h1 {
+	margin: 0;
+	flex: 1 1 auto;              /* title may shrink */
+}
+
+#toptitle.pagehead a {
+	flex: 0 0 auto;              /* link keeps its size and stays on the right */
+	white-space: nowrap;
+	font-size: 0.85em;
+}
+
 div#toptitle {
 	padding-bottom: 0.2em;
 	margin-bottom: 1.5em;
@@ -105,9 +123,7 @@ div#footer {
 	border-top: 1pt solid #939393;
 	padding-top: 0.1em;
 	margin-top: 4.0em;
-}
-
-div#footer a {
+	text-align: right;
 	font-size: 80%;
 	color: #939393;
 }
