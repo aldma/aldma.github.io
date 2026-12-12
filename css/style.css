@@ -1,27 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
 
 body {
-	color: #111111;
-	background-color: #fffafa;
-	font-family: 'Roboto', sans-serif;
-	font-size: 15px;
-	max-width: 40rem;
-	padding-bottom: 8px;
-	padding: 2rem 1rem;
-	margin: 0 auto;
+    color: #111111;
+    background-color: #fffafa;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    max-width: 40rem;
+    padding-bottom: 8px;
+    padding: 2rem 1rem;
+    margin: 0 auto;
 }
 
 #layout-content {
-	padding-top: 0.0em;
-	padding-left: 1.0em;
-	padding-right: 1.0em;
-	border: none;
-	background: #fffafa;
-	text-align: left;
-	vertical-align: top;
-	max-width: 747px;
-	margin: 0 auto;
+    padding-top: 0em;
+    padding-left: 1em;
+    padding-right: 1em;
+    border: none;
+    background: #fffafa;
+    text-align: left;
+    vertical-align: top;
+    max-width: 747px;
+    margin: 0 auto;
 }
 
 /* #ffc167; very light orange */
@@ -32,153 +32,166 @@ body {
 /* #4169e1; royalblue */
 
 a {
-	color: #4169e1;
-	text-decoration: none;
+    color: #4169e1;
+    text-decoration: none;
 }
 
 a:hover {
-	color: #f4a460;
-	cursor: pointer;
+    color: #f4a460;
+    cursor: pointer;
 }
 
 #toptitle.pagehead {
-	display: flex;               /* the id selector beats any existing div#toptitle rule */
-	flex-flow: row nowrap;       /* never wrap */
-	justify-content: space-between;
-	align-items: baseline;
-	gap: 1em;
+    display: flex; /* the id selector beats any existing div#toptitle rule */
+    flex-flow: row nowrap; /* never wrap */
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1em;
 }
 #toptitle.pagehead h1 {
-	margin: 0;
-	flex: 1 1 auto;              /* title may shrink */
+    margin: 0;
+    flex: 1 1 auto; /* title may shrink */
 }
 
 #toptitle.pagehead a {
-	flex: 0 0 auto;              /* link keeps its size and stays on the right */
-	white-space: nowrap;
-	font-size: 0.85em;
+    flex: 0 0 auto; /* link keeps its size and stays on the right */
+    white-space: nowrap;
+    font-size: 0.85em;
 }
 
 div#toptitle {
-	padding-bottom: 0.2em;
-	margin-bottom: 1.5em;
-	border-bottom: 1px solid
+    padding-bottom: 0.2em;
+    margin-bottom: 1.5em;
+    border-bottom: 1px solid;
 }
 
-div#toptitle + h2, div#toptitle + h3 {
-	margin-top: -0.7em;
+div#toptitle + h2,
+div#toptitle + h3 {
+    margin-top: -0.7em;
 }
 
 em {
-	font-style: italic;
+    font-style: italic;
 }
 
-h1, h2, h3, h4, h5, h6 {
-	/*font-family: 'Roboto Slab', serif;*/
-	color: #f4a460;
-	font-weight: normal;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    /*font-family: 'Roboto Slab', serif;*/
+    color: #f4a460;
+    font-weight: normal;
 }
 
-h1, h2, h3 {
-	margin-top: 0.7em;
-	margin-bottom: 0.3em;
-	padding-bottom: 0.2em;
-	line-height: 1.0;
-	padding-top: 0.5em;
-	border-bottom: 1px solid #939393;
+h1,
+h2,
+h3 {
+    margin-top: 0.7em;
+    margin-bottom: 0.3em;
+    padding-bottom: 0.2em;
+    line-height: 1;
+    padding-top: 0.5em;
+    border-bottom: 1px solid #939393;
 }
 
 h1 {
-	font-size: 130%;
-	font-weight: 500;
+    font-size: 130%;
+    font-weight: 500;
 }
 
 h2 {
-	padding-top: 0.8em;
-	font-size: 120%;
-	border-bottom: none;
+    padding-top: 0.8em;
+    font-size: 120%;
+    border-bottom: none;
 }
 
 h2 + h3 {
-	padding-top: 0.2em;
+    padding-top: 0.2em;
 }
 
 h3 {
-	font-size: 110%;
-	border-bottom: none;
+    font-size: 110%;
+    border-bottom: none;
 }
 
-h4, h5, h6 {
-	color: #939393;
+h4,
+h5,
+h6 {
+    color: #939393;
 }
 
 p {
-	margin-top: 0.0em;
-	margin-bottom: 0.8em;
-	padding: 0;
-	/*line-height: 1.3;*/
+    margin-top: 0em;
+    margin-bottom: 0.8em;
+    padding: 0;
+    /*line-height: 1.3;*/
 }
 
 div#footer {
-	border-top: 1pt solid #939393;
-	padding-top: 0.1em;
-	margin-top: 4.0em;
-	text-align: right;
-	font-size: 80%;
-	color: #939393;
+    border-top: 1pt solid #939393;
+    padding-top: 0.1em;
+    margin-top: 4em;
+    text-align: right;
+    font-size: 80%;
+    color: #939393;
 }
 
 dl {
-	margin-top: 0.2em;
-	padding-top: 0;
-	margin-bottom: 0.8em;
+    margin-top: 0.2em;
+    padding-top: 0;
+    margin-bottom: 0.8em;
 }
 
 dt {
-	margin-top: 0.5em;
-	margin-bottom: 0;
+    margin-top: 0.5em;
+    margin-bottom: 0;
 }
 
 dl {
-	margin-left: 20px;
+    margin-left: 20px;
 }
 
 dd > *:first-child {
-	margin-top: 0;
+    margin-top: 0;
 }
 
 dd p {
-	margin-bottom: 0.3em;
+    margin-bottom: 0.3em;
 }
 
-#layout-content h1:first-child, #layout-content h2:first-child, #layout-content h3:first-child {
-	margin-top: -0.7em;
+#layout-content h1:first-child,
+#layout-content h2:first-child,
+#layout-content h3:first-child {
+    margin-top: -0.7em;
 }
 
-div#toptitle h1, #layout-content div#toptitle h1 {
-	margin-bottom: 0.0em;
-	padding-bottom: 0.1em;
-	padding-top: 0;
-	margin-top: 0.5em;
-	border-bottom: none;
+div#toptitle h1,
+#layout-content div#toptitle h1 {
+    margin-bottom: 0em;
+    padding-bottom: 0.1em;
+    padding-top: 0;
+    margin-top: 0.5em;
+    border-bottom: none;
 }
 
 .bib-info {
-	font-size: 90%;
-	color: #939393;
+    font-size: 80%;
+    color: #939393;
 }
 
 .bib-title {
-	font-size: 100%;
-	font-style: normal;
-	margin-top: 0.5ex;
+    font-size: 100%;
+    font-style: normal;
+    margin-top: 0.5ex;
 }
 
 .author {
-	font-size: 110%;
-	font-style: normal;
-	font-variant: small-caps;
-	text-transform: lowercase;
+    font-size: 110%;
+    font-style: normal;
+    font-variant: small-caps;
+    text-transform: lowercase;
 }
 
 .bib-links {
@@ -197,28 +210,28 @@ div.bib-abstract {
 }
 
 div.bib-bibtex {
-    font-size: 90%;
-	font-family: monospace;
+    font-size: 80%;
+    font-family: monospace;
     font-weight: normal;
 }
 
 .news {
-  display: grid;
-  grid-template-columns: 3.5rem 1fr;
-  row-gap: 0.25rem;
-  column-gap: 0.5rem;
-  align-items: baseline;
+    display: grid;
+    grid-template-columns: 3.5rem 1fr;
+    row-gap: 0.25rem;
+    column-gap: 0.5rem;
+    align-items: baseline;
 }
 .news dt {
-/*   font-weight: 600; */
-  font-size: 80%;
-  color: #939393;
+    /*   font-weight: 600; */
+    font-size: 80%;
+    color: #939393;
 }
 .news dd {
-  margin: 0;
+    margin: 0;
 }
 
 .refs {
-  font-size: 0.85em;
-  margin-top: 0.3em;
+    font-size: 0.85em;
+    margin-top: 0.3em;
 }
